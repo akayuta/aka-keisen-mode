@@ -106,3 +106,10 @@ WSL `-nw` や Markdown とファイル互換を保ったまま直すには、`in
 ```bash
 emacs --batch -Q -L . -l aka-keisen-mode-test.el -f ert-run-tests-batch-and-exit
 ```
+
+## ライセンス・免責事項
+
+本ソフトウェアは **[GNU General Public License v3.0 or later (GPL-3.0-or-later)](LICENSE)** のもとで公開しています（ライセンス全文: [GNU GPL v3.0](https://www.gnu.org/licenses/gpl-3.0.html)）。
+
+- **利用・改変・再配布**: GPL v3.0（またはそれ以降のバージョン）の条件に従い、どなたでも自由に利用・改変・再配布していただけます（フォークや独自の改版も歓迎します）。
+- **無保証・免責**: 本ソフトウェアは「現状有姿（AS IS）」かつ**無保証**で提供されます。不具合の修正義務を含め、本ソフトウェアの利用・改変・再配布によって生じたいかなる損害についても、作者は一切の責任を負いません。詳細は [LICENSE](LICENSE) をご確認ください。

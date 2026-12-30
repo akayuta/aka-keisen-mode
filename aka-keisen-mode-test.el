@@ -1,5 +1,7 @@
 ;;; aka-keisen-mode-test.el --- ERT tests for aka-keisen-mode -*- lexical-binding: t; -*-
 
+;; SPDX-License-Identifier: GPL-3.0-or-later
+
 ;;; Commentary:
 ;; Automated test suite for `aka-keisen-mode'.
 ;; Run with:
